@@ -6,7 +6,35 @@
     <title>Document</title>
 </head>
 <body>
-    
+    <center><h1>CUSTOMER FORM</h1></center>
+
+    <input type="text" placeholder="Enter your ID"  id="txtID" >
+    <input type="text" placeholder="Enter your name"  id="txtName" >
+    <input type="text" placeholder="Enter Your age"  id="txtAge" >
+    <input type="text" placeholder="Enter your address"  id="txtAddress" >
+
+    <hr>
+
+    <input type="button" value="Add Customer" onclick="btnAddCustomerOnAction()">
+    <input type="button" value="Search by ID" onclick="btnSearchIdOnAction()">
+    <input type="button" value="Delete by ID" onclick="btnDeleteIdOnAction()">
+    <input type="button" value="Update by ID" onclick="btnUpdateIdOnAction()">
+    <input type="button" value="Clear data" onclick="btnClearDataOnAction()">
+    <input type="button" value="Load table" onclick="btnLoadTableOnAction()">
+
+    <hr>
+
+  <table border="1" id="tblCustomer">
+    <tr>
+        <td>ID</td>
+        <td>Name</td>
+        <td>Age</td>
+        <td>Address</td>
+
+    </tr>
+
+
+  </table>
 
 
     <script src="js/app.js"></script>
