@@ -61,5 +61,9 @@ localStorage.setItem("customer1",custString)
 
 localStorage.setItem("cust",JSON.stringify(customer));
 
+
+console.log(JSON.parse(localStorage.getItem("customer1")));
+console.log(JSON.parse(localStorage.getItem("cust")));
+
  
 
