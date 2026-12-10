@@ -51,7 +51,15 @@ console.log(localStorage.getItem("customer"));
 console.log(customer);
 console.log(typeof customer);
 
+localStorage.clear();
+
 let custString = JSON.stringify(customer);
 console.log(custString);
 console.log(typeof custString); 
+
+localStorage.setItem("customer1",custString)
+
+localStorage.setItem("cust",JSON.stringify(customer));
+
+ 
 
